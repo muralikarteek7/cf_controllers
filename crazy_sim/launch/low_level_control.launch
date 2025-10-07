@@ -1,0 +1,4 @@
+<launch>
+    <node name="low_level_controller" pkg="crazy_sim" type="low_level_controller.py" output="screen">
+    </node>
+</launch>

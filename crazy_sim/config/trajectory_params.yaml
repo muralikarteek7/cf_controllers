@@ -1,0 +1,10 @@
+trajectory:
+    avg_velocity: 0.4  # m/s
+    timestep: 0.01
+    num_gates: 4
+    iterations: 10
+    max_roll: 0.5      # rad
+    max_pitch: 0.5     # rad
+    max_yaw_rate: 6.0  # rad/s
+    max_velocity: 1.0  # m/s
+    max_acceleration: 6.0  # m/s^2

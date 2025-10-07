@@ -1,0 +1,4 @@
+<launch>
+    <node name="caspid_node" pkg="crazy_sim" type="cas_pid_node.py" output="screen">
+    </node>
+</launch>
